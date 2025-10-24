@@ -12,3 +12,9 @@ O projeto **ConectaPet** faz parte da disciplina *Desenvolvimento Front-End* e v
 - Git e GitHub (versionamento e deploy)
 
 ## 📁 Organização de pastas
+## 📁 Organização de pastas
+
+```text
+assets/ → imagens, css e js  
+pages/ → páginas secundárias  
+docs/ → documentação e requisitos  
