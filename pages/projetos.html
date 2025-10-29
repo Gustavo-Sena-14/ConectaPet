@@ -4,51 +4,86 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ConectaPet - Projetos</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
-  <header>
-    <h1>Projetos e Voluntariado</h1>
-    <nav>
-      <ul>
-        <li><a href="../index.html">Início</a></li>
-        <li><a href="projetos.html">Projetos</a></li>
-        <li><a href="cadastro.html">Cadastro</a></li>
-      </ul>
-    </nav>
-  </header>
+ <header>
+  <div class="logo">ConectaPet</div>
+
+ <nav class="nav-menu">
+  <ul>
+    <li><a href="../index.html">Início</a></li>
+
+  <li class="has-submenu">
+  <span>Projetos ▾</span>
+  <ul class="submenu">
+    <li><a href="projetos.html#todos">Todos os projetos</a></li>
+    <li><a href="projetos.html#voluntario">Seja voluntário</a></li>
+    <li><a href="projetos.html#doar">Como doar</a></li>
+  </ul>
+</li>
+
+
+    <li><a href="cadastro.html">Cadastro</a></li>
+  </ul>
+</nav>
+
+
+  <div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</header>
+
 
   <main>
-    <section>
-      <h2>Nossos Projetos</h2>
+   <section>
+  <h2>Nossos Projetos</h2>
 
-      <article>
-        <h3>Projeto Resgate Urbano</h3>
-        <p>Equipe especializada em resgatar animais abandonados, prestar cuidados veterinários e promover adoções seguras.</p>
-        <img src="../assets/img/animais/resgate.jpg" alt="Equipe resgatando um cachorro" />
-      </article>
+  <div class="cards">
+    <article class="card">
+      <h3>Projeto Resgate Urbano</h3>
+      <p>Equipe especializada em resgatar animais abandonados, prestar cuidados veterinários e promover adoções seguras.</p>
+      <img src="../assets/img/animais/resgate.jpg" alt="Equipe resgatando um cachorro em área urbana">
+      <div class="tags">
+        <span class="badge">Resgate</span>
+        <span class="badge">Saúde</span>
+      </div>
+      <a class="btn" href="#voluntario">Quero ser voluntário</a>
+    </article>
 
-      <article>
-        <h3>Projeto Mutirão de Castração</h3>
-        <p>Campanhas mensais de castração gratuita para comunidades de baixa renda, reduzindo o abandono animal.</p>
-        <img src="../assets/img/animais/castracao.jpg" alt="Veterinários realizando castração em cães" />
-      </article>
+    <article class="card">
+      <h3>Mutirão de Castração</h3>
+      <p>Campanhas de castração a baixo custo em parceria com clínicas e veterinários voluntários.</p>
+      <img src="../assets/img/animais/castracao.jpg" alt="Veterinários realizando mutirão de castração">
+      <div class="tags">
+        <span class="badge">Castração</span>
+        <span class="badge">Prevenção</span>
+      </div>
+      <a class="btn" href="#doar">Apoiar com doação</a>
+    </article>
 
-      <article>
-        <h3>Projeto Doação Solidária</h3>
-        <p>Iniciativa para arrecadar alimentos, medicamentos e cobertores para abrigos parceiros.</p>
-        <img src="../assets/img/animais/doacao.jpg" alt="Pessoas doando ração e cobertores" />
-      </article>
-    </section>
+    <article class="card">
+      <h3>Doação Solidária</h3>
+      <p>Arrecadação de ração, medicamentos e cobertores para abrigos parceiros.</p>
+      <img src="../assets/img/animais/doacao.jpg" alt="Pessoas doando ração e cobertores para abrigo">
+      <div class="tags">
+        <span class="badge">Doações</span>
+        <span class="badge">Abrigos</span>
+      </div>
+      <a class="btn outline" href="#doar">Ver como doar</a>
+    </article>
+  </div>
+</section>
 
-    <section>
-      <h2>Como Ajudar</h2>
-      <p>Você pode contribuir como voluntário ou doando recursos para manter nossos projetos ativos.</p>
-      <p><a href="cadastro.html">Clique aqui e cadastre-se!</a></p>
-    </section>
   </main>
 
   <footer>
     <p>&copy; 2025 ConectaPet – Amor em ação.</p>
   </footer>
+
+  <script src="../assets/js/menu.js"></script>
+
 </body>
 </html>

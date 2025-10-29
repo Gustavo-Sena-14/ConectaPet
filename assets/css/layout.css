@@ -1,0 +1,112 @@
+/* ================================
+   LAYOUT GERAL E ESTRUTURA
+   ================================ */
+
+/* Cabeçalho */
+header {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  padding: var(--space-2);
+}
+
+header h1 {
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--space-2);
+}
+
+/* Navegação */
+nav ul {
+  display: flex;
+  gap: var(--space-3);
+}
+
+nav a {
+  color: var(--color-white);
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--color-secondary);
+}
+
+/* Conteúdo principal */
+main {
+  padding: var(--space-4);
+  display: grid;
+  grid-template-columns: 1fr minmax(auto, 900px) 1fr;
+}
+
+main section {
+  grid-column: 2;
+  margin-bottom: var(--space-5);
+}
+
+/* Imagem principal */
+main img {
+  width: 100%;
+  max-width: 600px; /* limita o tamanho máximo */
+  height: auto; /* mantém proporção */
+  border-radius: 12px;
+  display: block; /* permite centralizar */
+  margin: var(--space-3) auto; /* centraliza */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* sombra leve */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* suaviza o hover */
+}
+
+/* Efeito hover */
+main img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ================================
+   RESPONSIVIDADE
+   ================================ */
+
+/* Dispositivos grandes */
+@media (min-width: 1200px) {
+  main {
+    grid-template-columns: 1fr minmax(auto, 1100px) 1fr;
+  }
+}
+
+/* Laptops */
+@media (max-width: 1024px) {
+  header h1 {
+    font-size: var(--font-size-lg);
+  }
+  main {
+    padding: var(--space-3);
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Smartphones médios */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: var(--font-size-md);
+  }
+  footer {
+    font-size: var(--font-size-xs);
+  }
+}
+
+/* Smartphones pequenos */
+@media (max-width: 360px) {
+  nav ul {
+    gap: var(--space-1);
+  }
+}
+
+main h2 { margin-bottom: var(--space-2); }
+main p  { margin-bottom: var(--space-2); }
+section { margin-bottom: var(--space-5); }
