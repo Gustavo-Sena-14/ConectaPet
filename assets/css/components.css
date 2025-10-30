@@ -225,13 +225,6 @@ select:focus {
   .submenu a { padding-left: 0; }
 }
 
-/* Texto "Projetos" como rótulo sem link */
-.has-submenu > span {
-  color: var(--color-white);
-  font-weight: bold;
-  cursor: default;
-  display: inline-block;
-}
 
 
 /* ============================
