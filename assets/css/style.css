@@ -39,3 +39,169 @@
   90% { opacity: 1; transform: translateY(0); }
   100% { opacity: 0; transform: translateY(20px); }
 }
+
+/* ================================
+   ACESSIBILIDADE – ALTO CONTRASTE
+   ================================ */
+
+:focus-visible {
+  outline: 3px solid #ffd400;
+  outline-offset: 3px;
+}
+
+/* Modo Alto Contraste */
+body.high-contrast {
+  background: #000 !important;
+  color: #fff !important;
+}
+
+/* Links */
+body.high-contrast a {
+  color: #ffd400 !important;
+  text-decoration: underline;
+}
+
+/* Cabeçalho e rodapé */
+body.high-contrast header,
+body.high-contrast footer {
+  background: #000 !important;
+  color: #fff !important;
+  border-bottom: 2px solid #fff;
+}
+
+/* Navegação */
+body.high-contrast .nav-menu a {
+  color: #fff !important;
+}
+body.high-contrast .nav-menu a:hover,
+body.high-contrast .nav-menu a:focus-visible {
+  color: #ffd400 !important;
+}
+
+/* Botões */
+body.high-contrast .btn {
+  background: #ffd400 !important;
+  color: #000 !important;
+  border-color: #ffd400 !important;
+}
+body.high-contrast .btn.outline {
+  background: transparent !important;
+  color: #ffd400 !important;
+  border-color: #ffd400 !important;
+}
+
+/* Estrutura geral */
+body.high-contrast section,
+body.high-contrast .card,
+body.high-contrast .form-group,
+body.high-contrast .alert,
+body.high-contrast .toast,
+body.high-contrast .modal {
+  background: #000 !important;
+  color: #fff !important;
+  border: 1px solid #fff !important;
+  box-shadow: none !important;
+}
+
+/* Alertas */
+body.high-contrast .alert.success {
+  background: #003b00 !important;
+  border-color: #00ff6a !important;
+  color: #fff !important;
+}
+
+/* Fechar modal / alert */
+body.high-contrast .close,
+body.high-contrast .modal a {
+  color: #ffd400 !important;
+}
+
+/* Inputs */
+body.high-contrast input,
+body.high-contrast select,
+body.high-contrast textarea {
+  background: #000 !important;
+  color: #fff !important;
+  border: 1px solid #fff !important;
+}
+
+/* Inputs com erro */
+body.high-contrast .input-error {
+  border-color: #ff5858 !important;
+}
+
+/* Imagens */
+body.high-contrast img {
+  filter: contrast(120%);
+}
+
+/* ================================
+   ACESSIBILIDADE – FORMULÁRIOS
+   ================================ */
+body.high-contrast .cadastro {
+  background: #000 !important;
+  color: #fff !important;
+  border: 1px solid #fff !important;
+  box-shadow: none !important;
+}
+
+body.high-contrast .cadastro h2,
+body.high-contrast .cadastro p {
+  color: #fff !important;
+}
+
+body.high-contrast input,
+body.high-contrast select,
+body.high-contrast textarea {
+  background: #000 !important;
+  color: #fff !important;
+  border: 2px solid #fff !important;
+  border-radius: 4px;
+  padding: 8px;
+}
+
+body.high-contrast input:focus,
+body.high-contrast select:focus,
+body.high-contrast textarea:focus {
+  outline: 2px solid #ffd400 !important;
+  border-color: #ffd400 !important;
+}
+
+body.high-contrast label {
+  color: #ffd400 !important;
+  font-weight: bold;
+}
+
+body.high-contrast .error-message {
+  color: #ff4040 !important;
+  font-weight: bold;
+}
+
+body.high-contrast .form-actions .btn {
+  background: #ffd400 !important;
+  color: #000 !important;
+  border: 2px solid #ffd400 !important;
+  font-weight: bold;
+}
+body.high-contrast .form-actions .btn:hover {
+  background: #fff !important;
+  color: #000 !important;
+}
+
+body.high-contrast .toast-success {
+  background: #00b000 !important;
+  color: #fff !important;
+  border: 2px solid #00ff6a !important;
+}
+
+body.high-contrast .form-grid {
+  border-top: 1px solid #fff !important;
+  border-bottom: 1px solid #fff !important;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+body.high-contrast a {
+  color: #ffd400 !important;
+  text-decoration: underline;
+}

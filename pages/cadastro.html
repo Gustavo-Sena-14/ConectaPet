@@ -9,8 +9,8 @@
   <meta name="description" content="Cadastre-se como voluntário ou doador e ajude a ConectaPet a transformar a vida de animais em situação de vulnerabilidade." />
   <meta name="author" content="ConectaPet" />
 
-  <!-- Estilos principais -->
-  <link rel="stylesheet" href="../assets/css/style.css" />
+  <!-- CSS minificado -->
+  <link rel="stylesheet" href="../assets/css/style.min.css" />
 </head>
 
 <body>
@@ -18,7 +18,7 @@
   <header>
     <div class="logo">ConectaPet</div>
 
-    <nav class="nav-menu">
+    <nav class="nav-menu" aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Início</a></li>
 
@@ -31,14 +31,12 @@
           </ul>
         </li>
 
-        <li><a href="cadastro.html" class="active">Cadastro</a></li>
+        <li><a href="cadastro.html" aria-current="page">Cadastro</a></li>
       </ul>
     </nav>
 
     <div class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação">
-      <span></span>
-      <span></span>
-      <span></span>
+      <span></span><span></span><span></span>
     </div>
   </header>
 
@@ -50,7 +48,6 @@
 
       <form id="cadastroForm" novalidate>
         <div class="form-grid">
-
           <div class="form-group">
             <label for="nome">Nome Completo</label>
             <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required />
@@ -109,12 +106,33 @@
     </section>
   </main>
 
+  <!-- ===== BOTÃO DE ACESSIBILIDADE ===== -->
+  <div class="accessibility-controls" style="text-align:center; margin: 20px;">
+    <button id="toggle-contrast" class="btn outline" aria-pressed="false" aria-label="Ativar modo alto contraste">
+      Alto Contraste
+    </button>
+  </div>
+
   <!-- ===== RODAPÉ ===== -->
   <footer>
     <p>&copy; 2025 ConectaPet – Transformando vidas com amor e empatia.</p>
   </footer>
 
   <!-- ===== SCRIPTS ===== -->
+  <script>
+    const toggle = document.getElementById('toggle-contrast');
+    const saved = localStorage.getItem('high-contrast') === 'true';
+    if (saved) {
+      document.body.classList.add('high-contrast');
+      toggle.setAttribute('aria-pressed', 'true');
+    }
+    toggle.addEventListener('click', () => {
+      const active = document.body.classList.toggle('high-contrast');
+      toggle.setAttribute('aria-pressed', active);
+      localStorage.setItem('high-contrast', active);
+    });
+  </script>
+
   <script src="../assets/js/menu.js"></script>
   <script src="../assets/js/templates.js"></script>
   <script src="../assets/js/router.js"></script>

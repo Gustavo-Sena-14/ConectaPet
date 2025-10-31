@@ -1,0 +1,17 @@
+body.high-contrast {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+header, footer {
+  background-color: #111 !important;
+}
+
+a {
+  color: #00ffff !important;
+}
+
+button, .btn {
+  background-color: #00ffff !important;
+  color: #000 !important;
+}

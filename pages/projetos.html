@@ -4,85 +4,118 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ConectaPet - Projetos</title>
-  <link rel="stylesheet" href="../assets/css/style.css">
+
+  <!-- SEO e acessibilidade -->
+  <meta name="description" content="Conheça os projetos da ConectaPet voltados ao resgate, adoção e cuidado com animais." />
+  <meta name="author" content="ConectaPet" />
+
+  <!-- CSS minificado -->
+  <link rel="stylesheet" href="../assets/css/style.min.css" />
 </head>
+
 <body>
- <header>
-  <div class="logo">ConectaPet</div>
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="logo">ConectaPet</div>
 
- <nav class="nav-menu">
-  <ul>
-    <li><a href="../index.html">Início</a></li>
+    <nav class="nav-menu" aria-label="Menu principal">
+      <ul>
+        <li><a href="../index.html">Início</a></li>
 
-    <li class="has-submenu">
-      <a href="projetos.html">Projetos</a>
-      <ul class="submenu">
-        <li><a href="projetos.html#todos">Todos os projetos</a></li>
-        <li><a href="projetos.html#voluntario">Seja voluntário</a></li>
-        <li><a href="projetos.html#doar">Como doar</a></li>
+        <li class="has-submenu">
+          <a href="projetos.html" aria-current="page">Projetos</a>
+          <ul class="submenu">
+            <li><a href="projetos.html#todos">Todos os projetos</a></li>
+            <li><a href="projetos.html#voluntario">Seja voluntário</a></li>
+            <li><a href="projetos.html#doar">Como doar</a></li>
+          </ul>
+        </li>
+
+        <li><a href="cadastro.html">Cadastro</a></li>
       </ul>
-    </li>
+    </nav>
 
-    <li><a href="cadastro.html">Cadastro</a></li>
-  </ul>
-</nav>
+    <div class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
 
-
-  <div class="menu-toggle" id="menu-toggle">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
-</header>
-
-
+  <!-- ===== CONTEÚDO ===== -->
   <main>
-   <section>
-  <h2>Nossos Projetos</h2>
+    <section id="todos">
+      <h2>Nossos Projetos</h2>
 
-  <div class="cards">
-    <article class="card">
-      <h3>Projeto Resgate Urbano</h3>
-      <p>Equipe especializada em resgatar animais abandonados, prestar cuidados veterinários e promover adoções seguras.</p>
-      <img src="../assets/img/animais/resgate.jpg" alt="Equipe resgatando um cachorro em área urbana">
-      <div class="tags">
-        <span class="badge">Resgate</span>
-        <span class="badge">Saúde</span>
+      <div class="cards">
+        <article class="card">
+          <h3>Projeto Resgate Urbano</h3>
+          <p>Equipe especializada em resgatar animais abandonados, prestar cuidados veterinários e promover adoções seguras.</p>
+          <img src="../assets/img/animais/resgate.jpg" alt="Equipe resgatando um cachorro em área urbana" />
+          <div class="tags">
+            <span class="badge">Resgate</span>
+            <span class="badge">Saúde</span>
+          </div>
+          <a class="btn" href="#voluntario">Quero ser voluntário</a>
+        </article>
+
+        <article class="card">
+          <h3>Mutirão de Castração</h3>
+          <p>Campanhas de castração a baixo custo em parceria com clínicas e veterinários voluntários.</p>
+          <img src="../assets/img/animais/castracao.jpg" alt="Veterinários realizando mutirão de castração" />
+          <div class="tags">
+            <span class="badge">Castração</span>
+            <span class="badge">Prevenção</span>
+          </div>
+          <a class="btn" href="#doar">Apoiar com doação</a>
+        </article>
+
+        <article class="card">
+          <h3>Doação Solidária</h3>
+          <p>Arrecadação de ração, medicamentos e cobertores para abrigos parceiros.</p>
+          <img src="../assets/img/animais/doacao.jpg" alt="Pessoas doando ração e cobertores para abrigo" />
+          <div class="tags">
+            <span class="badge">Doações</span>
+            <span class="badge">Abrigos</span>
+          </div>
+          <a class="btn outline" href="#doar">Ver como doar</a>
+        </article>
       </div>
-      <a class="btn" href="#voluntario">Quero ser voluntário</a>
-    </article>
-
-    <article class="card">
-      <h3>Mutirão de Castração</h3>
-      <p>Campanhas de castração a baixo custo em parceria com clínicas e veterinários voluntários.</p>
-      <img src="../assets/img/animais/castracao.jpg" alt="Veterinários realizando mutirão de castração">
-      <div class="tags">
-        <span class="badge">Castração</span>
-        <span class="badge">Prevenção</span>
-      </div>
-      <a class="btn" href="#doar">Apoiar com doação</a>
-    </article>
-
-    <article class="card">
-      <h3>Doação Solidária</h3>
-      <p>Arrecadação de ração, medicamentos e cobertores para abrigos parceiros.</p>
-      <img src="../assets/img/animais/doacao.jpg" alt="Pessoas doando ração e cobertores para abrigo">
-      <div class="tags">
-        <span class="badge">Doações</span>
-        <span class="badge">Abrigos</span>
-      </div>
-      <a class="btn outline" href="#doar">Ver como doar</a>
-    </article>
-  </div>
-</section>
-
+    </section>
   </main>
 
+  <!-- ===== BOTÃO DE ACESSIBILIDADE ===== -->
+  <div class="accessibility-controls" style="text-align:center; margin: 20px;">
+    <button id="toggle-contrast" class="btn outline" aria-pressed="false" aria-label="Ativar modo alto contraste">
+      Alto Contraste
+    </button>
+  </div>
+
+  <!-- ===== RODAPÉ ===== -->
   <footer>
     <p>&copy; 2025 ConectaPet – Amor em ação.</p>
   </footer>
 
-  <script src="../assets/js/menu.js"></script>
+  <!-- ===== SCRIPTS ===== -->
+  <script>
+    const toggle = document.getElementById('toggle-contrast');
+    const saved = localStorage.getItem('high-contrast') === 'true';
+    if (saved) {
+      document.body.classList.add('high-contrast');
+      toggle.setAttribute('aria-pressed', 'true');
+    }
+    toggle.addEventListener('click', () => {
+      const active = document.body.classList.toggle('high-contrast');
+      toggle.setAttribute('aria-pressed', active);
+      localStorage.setItem('high-contrast', active);
+    });
+  </script>
 
+  <script src="../assets/js/menu.js"></script>
+  <script src="../assets/js/templates.js"></script>
+  <script src="../assets/js/router.js"></script>
+  <script src="../assets/js/storage.js"></script>
+  <script src="../assets/js/form.js"></script>
+  <script src="../assets/js/main.js"></script>
 </body>
 </html>
